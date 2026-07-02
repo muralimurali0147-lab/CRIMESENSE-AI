@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Officer Demo",
+    "email": "demo@crimesense.ai",
+    "passwordHash": "2bb80d537b1da3e38bd30361aa855686bde0eacd7162fef6a25fe97bf527a25b",
+    "role": "Crime Analyst"
+  },
+  {
+    "id": 2,
+    "name": "Murali",
+    "email": "muralimurali0147@gmail.com",
+    "passwordHash": "85d6385b945c0d602103db39b0b654b2af93b5127938e26a959c123f0789b948",
+    "role": "Crime Analyst"
+  }
+]

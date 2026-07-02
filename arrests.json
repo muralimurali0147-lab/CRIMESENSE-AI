@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "caseId": "CS-2026-001",
+    "suspect": "Under Review",
+    "officer": "Inspector Raj",
+    "status": "Custody",
+    "location": "Anna Nagar",
+    "createdAt": "2026-06-30 10:20"
+  },
+  {
+    "id": 2,
+    "caseId": "CS-2026-002",
+    "suspect": "Unknown",
+    "officer": "SI Meena",
+    "status": "Warrant Pending",
+    "location": "T Nagar",
+    "createdAt": "2026-06-30 12:00"
+  }
+]

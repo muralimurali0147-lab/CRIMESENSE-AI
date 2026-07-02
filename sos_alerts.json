@@ -1,0 +1,44 @@
+[
+  {
+    "id": 3,
+    "name": "Murali",
+    "phone": "",
+    "location": "thanjavur",
+    "latitude": "kumbakonam",
+    "longitude": "",
+    "message": "somebody kitnap me\n",
+    "status": "SOS Raised",
+    "recipient": "muralimurali0147@gmail.com",
+    "createdAt": "2026-07-01 17:41",
+    "mapLink": "",
+    "mailto": "mailto:muralimurali0147@gmail.com?subject=Women%20Safety%20SOS%20Alert%20%233&body=Women%20Safety%20SOS%20Alert%0AName%3A%20Murali%0APhone%3A%20%0ALocation%3A%20thanjavur%0ACoordinates%3A%20kumbakonam%2C%20%0AMap%3A%20%0AMessage%3A%20somebody%20kitnap%20me%0A%0ATime%3A%202026-07-01%2017%3A41"
+  },
+  {
+    "id": 2,
+    "name": "Anonymous",
+    "phone": "",
+    "location": "Current location",
+    "latitude": "",
+    "longitude": "",
+    "message": "Emergency help required.",
+    "status": "SOS Raised",
+    "recipient": "muralimurali0147@gmail.com",
+    "createdAt": "2026-06-30 16:48",
+    "mapLink": "",
+    "mailto": "mailto:muralimurali0147@gmail.com?subject=Women%20Safety%20SOS%20Alert%20%232&body=Women%20Safety%20SOS%20Alert%0AName%3A%20Anonymous%0APhone%3A%20%0ALocation%3A%20Current%20location%0ACoordinates%3A%20%2C%20%0AMap%3A%20%0AMessage%3A%20Emergency%20help%20required.%0ATime%3A%202026-06-30%2016%3A48"
+  },
+  {
+    "id": 1,
+    "name": "Habul",
+    "phone": "6383904593",
+    "location": "kumbakonam",
+    "latitude": "",
+    "longitude": "",
+    "message": "aakash kitnap me",
+    "status": "SOS Raised",
+    "recipient": "muralimurali0147@gmail.com",
+    "createdAt": "2026-06-30 16:48",
+    "mapLink": "",
+    "mailto": "mailto:muralimurali0147@gmail.com?subject=Women%20Safety%20SOS%20Alert%20%231&body=Women%20Safety%20SOS%20Alert%0AName%3A%20Habul%0APhone%3A%206383904593%0ALocation%3A%20kumbakonam%0ACoordinates%3A%20%2C%20%0AMap%3A%20%0AMessage%3A%20aakash%20kitnap%20me%0ATime%3A%202026-06-30%2016%3A48"
+  }
+]

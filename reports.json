@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Weekly Hotspot Review",
+    "category": "Hotspots",
+    "status": "Ready",
+    "summary": "Patrol allocation for high-risk urban zones.",
+    "createdAt": "2026-06-30 16:00"
+  },
+  {
+    "id": 2,
+    "title": "Patrol Allocation Brief",
+    "category": "Operations",
+    "status": "Draft",
+    "summary": "Night patrol plan for repeated theft zones.",
+    "createdAt": "2026-06-30 16:15"
+  }
+]

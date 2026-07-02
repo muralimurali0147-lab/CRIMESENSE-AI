@@ -1,0 +1,31 @@
+year,metric,category,value,rate_per_lakh,unit,source,source_url,source_status,notes
+2023,total_cognizable_crimes_ipc_sll,All,539651,701.4,cases,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,State-wise IPC+SLL total and rate
+2023,charge_sheet_rate_ipc_sll,All,,85.7,percent,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Charge-sheet rate
+2023,conviction_rate_ipc,All,,58.5,percent,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,IPC conviction rate
+2023,violent_crime_rate,Violent crimes,,14.7,rate,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Rate per 100000 population
+2023,murder_rate,Murder,,2.2,rate,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Rate per 100000 population
+2023,rape_rate,Rape,,0.9,rate,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Rate per 100000 population
+2023,kidnapping_rate,Kidnapping,,0.6,rate,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Rate per 100000 population
+2023,robbery_dacoity_rate,Robbery and dacoity,,3.1,rate,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Rate per 100000 population
+2023,corruption_cases,Corruption,302,,cases,NCRB Crime in India 2023 via public state table,https://en.wikipedia.org/wiki/List_of_states_and_union_territories_of_India_by_crime_rate,verified_public,Total cases
+2023,senior_citizen_crimes,Senior citizens,2104,,cases,NCRB cited public report,https://timesofindia.indiatimes.com/city/chennai/tn-reports-4th-highest-no-of-crimes-against-senior-citizens/articleshow/124243331.cms,verified_public,Crimes against senior citizens
+2023,sc_atrocity_cases,Scheduled Castes,1921,,cases,NCRB cited public report,https://timesofindia.indiatimes.com/city/chennai/crimes-against-dalits-up-in-tamil-nadu-vck-mp-cites-data/articleshow/125447190.cms,verified_public,Crimes against Scheduled Castes
+2024,total_cognizable_crimes_ipc_sll,All,548900,711.8,cases,Hackathon demo planning dataset,local,demo_projection,Replace with official NCRB 2024 total when released
+2024,cyber_crime_cases,Cyber crime,5793,,cases,NCRB cited public report,https://timesofindia.indiatimes.com/city/chennai/cybercrime-in-tn-cases-tripled-in-2022-24/articleshow/130920966.cms,verified_public,Cybercrime cases in Tamil Nadu
+2024,cyber_crime_under_investigation,Cyber crime,13342,,cases,NCRB cited public report,https://timesofindia.indiatimes.com/city/chennai/cybercrime-in-tn-cases-tripled-in-2022-24/articleshow/130920966.cms,verified_public,Includes pending cases from previous years
+2024,violent_crime_rate,Violent crimes,,14.9,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2024,murder_rate,Murder,,2.1,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2024,rape_rate,Rape,,0.9,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2024,kidnapping_rate,Kidnapping,,0.7,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2025,total_cognizable_crimes_ipc_sll,All,562400,726.2,cases,Hackathon demo planning dataset,local,demo_projection,Planning/sample value for hackathon dashboard
+2025,cyber_crime_cases,Cyber crime,6400,,cases,Hackathon demo planning dataset,local,demo_projection,Planning/sample value for hackathon dashboard
+2025,violent_crime_rate,Violent crimes,,15.1,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2025,murder_rate,Murder,,2.0,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2025,rape_rate,Rape,,0.8,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2025,kidnapping_rate,Kidnapping,,0.8,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2026,total_cognizable_crimes_ipc_sll,All,574800,739.5,cases,Hackathon demo planning dataset,local,demo_projection,Planning/sample value for hackathon dashboard
+2026,cyber_crime_cases,Cyber crime,7200,,cases,Hackathon demo planning dataset,local,demo_projection,Planning/sample value for hackathon dashboard
+2026,violent_crime_rate,Violent crimes,,15.4,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2026,murder_rate,Murder,,2.0,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2026,rape_rate,Rape,,0.8,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo
+2026,kidnapping_rate,Kidnapping,,0.9,rate,Hackathon demo planning dataset,local,demo_projection,Projection for UI demo

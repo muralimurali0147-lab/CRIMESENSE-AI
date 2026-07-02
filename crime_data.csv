@@ -1,0 +1,4 @@
+case_id,crime_type,severity,status,location,latitude,longitude,reported_at
+CS-2026-001,Robbery,High,Investigating,Anna Nagar,13.085,80.210,2026-06-30 09:35
+CS-2026-002,Vehicle Theft,Medium,Open,T Nagar,13.041,80.234,2026-06-30 11:10
+CS-2026-003,Assault,Critical,Escalated,Velachery,12.979,80.221,2026-06-30 13:50
